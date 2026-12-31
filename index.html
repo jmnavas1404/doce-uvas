@@ -4,38 +4,38 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex,nofollow,noimageindex">
-<meta name="theme-color" content="#0f1330">
-<title>Doce uvas para Tomate</title>
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍇</text></svg>">
+<meta name="theme-color" content="#1e0d30">
+<title>Para Tomate</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💌</text></svg>">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--noche:#0f1330;--oro:#f2c65a;--crema:#fbf3df;--uva:#8d5bb5}
-html,body{height:100%;background:#07091a;color:var(--crema);font:500 16px/1.55 Manrope,system-ui,sans-serif}
+:root{--noche:#1e0d30;--oro:#ff8fd8;--crema:#fff4ea;--rojo:#ff2e55}
+html,body{height:100%;background:#12071f;color:var(--crema);font:500 16px/1.55 Manrope,system-ui,sans-serif}
 body{display:grid;place-items:center;overflow:hidden}
 #app{position:relative;width:min(100vw,460px);height:100vh;height:100dvh;overflow:hidden;
-  background:radial-gradient(120% 80% at 50% 0%,#232a63,var(--noche) 65%)}
-#uvas{position:absolute;z-index:3;top:calc(12px + env(safe-area-inset-top));left:14px;right:14px;display:flex;justify-content:space-between}
-#uvas i{width:18px;height:18px;border-radius:50%;border:1.5px solid #fbf3df55;transition:.3s}
-#uvas i.on{background:radial-gradient(circle at 35% 30%,#d9b3f2,var(--uva) 70%);border-color:transparent}
+  background:radial-gradient(120% 80% at 50% 0%,#3a1a58,var(--noche) 65%)}
+#barra{position:absolute;z-index:3;top:calc(14px + env(safe-area-inset-top));left:18px;right:18px;height:6px;border-radius:9px;background:#fff4ea30}
+#barra i{display:block;height:100%;border-radius:9px;background:var(--rojo);transition:width .3s}
+.sobre{width:230px;flex-shrink:0;transform:rotate(-3deg)}
 section{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:16px;text-align:center;
   padding:52px 26px calc(92px + env(safe-area-inset-bottom));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:.45s}
 section.on{opacity:1;visibility:visible;transform:none}
 h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.1;font-weight:700}
-h1{font-size:2.7rem}h2{font-size:2rem}
+h1{font:700 1.8rem/1.25 Manrope,system-ui,sans-serif;max-width:12em}h2{font-size:2rem}
 em{color:var(--oro);font-weight:400}
 .mini{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:var(--oro);font-weight:700}
 figure{background:var(--crema);padding:10px 10px 14px;border-radius:6px;box-shadow:0 18px 40px #0008;transform:rotate(-2deg);flex-shrink:0;max-width:100%}
 figure img{display:block;width:100%;max-width:320px;height:min(46vh,400px);object-fit:cover;border-radius:3px}
 figure.ancha img{height:min(34vh,260px)}
-figcaption{color:var(--noche);font:italic 1.05rem Fraunces,Georgia,serif;padding-top:8px}
+figcaption{max-width:320px;color:var(--noche);font:italic 1.15rem/1.35 Fraunces,Georgia,serif;padding-top:8px}
 section:nth-of-type(even) figure{transform:rotate(2deg)}
 ul{list-style:none;width:100%;display:grid;gap:12px}
-li{background:#ffffff12;border:1px solid #f2c65a40;border-radius:18px;padding:14px 16px}
+li{background:#ffffff12;border:1px solid #ff8fd840;border-radius:18px;padding:14px 16px}
 li b{display:block;font:700 2.3rem/1.1 Fraunces,Georgia,serif;color:var(--oro)}
 li strong{display:block;font:700 1.3rem Fraunces,Georgia,serif;color:var(--oro)}
-button,a.boton{font:700 1rem Manrope,system-ui,sans-serif;border:0;border-radius:99px;padding:14px 26px;background:var(--oro);color:var(--noche);cursor:pointer;text-decoration:none;display:inline-block}
+button,a.boton{font:700 1rem Manrope,system-ui,sans-serif;border:0;border-radius:99px;padding:14px 26px;background:var(--rojo);color:var(--crema);cursor:pointer;text-decoration:none;display:inline-block}
 nav{position:absolute;z-index:3;left:18px;right:18px;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;justify-content:space-between}
 nav button{min-width:56px}
 #atras{background:#ffffff1c;color:var(--crema)}
@@ -55,49 +55,82 @@ blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
 </head>
 <body>
 <main id="app">
-<div id="uvas" aria-hidden="true"></div>
+<div id="barra" aria-hidden="true"><i></i></div>
 
 <section>
-  <div class="racimo">🍇</div>
-  <p class="mini">De Jotica para Tomate</p>
-  <h1>Doce uvas<br><em>para ti</em></h1>
-  <p>Antes de que acabe el año, cómete estas doce conmigo. Una por cada mes que pasé a tu lado.</p>
-  <button data-ir>Abrir mi regalo</button>
+  <svg class="sobre" viewBox="0 0 200 150" aria-hidden="true">
+    <rect x="6" y="6" width="188" height="130" rx="14" fill="#fff4ea" stroke="#ff8fd8" stroke-width="10"/>
+    <path d="M10 14 100 84 190 14" fill="none" stroke="#ff8fd8" stroke-width="9" stroke-linejoin="round"/>
+    <path d="M100 138C72 120 62 106 62 94c0-22 29-26 38-8 9-18 38-14 38 8 0 12-10 26-38 44Z" fill="#ff2e55"/>
+  </svg>
+  <h1>Tomate, Jotica te ha preparado algo</h1>
+  <button data-ir>Toca para abrir</button>
 </section>
 
 <section>
   <p class="mini">Julio</p>
   <h2>Aquel <em>atardecer</em></h2>
-  <figure class="ancha"><img src="fotos/atardecer.jpg" alt="Tú mirando el atardecer en la playa"><figcaption>El sol bajando y yo mirándote a ti</figcaption></figure>
+  <figure class="ancha"><img src="fotos/atardecer.jpg" alt="Aquel <em>atardecer</em>"></figure>
 </section>
 
 <section>
   <p class="mini">Junio</p>
   <h2>Nuestro <em>aniversario</em></h2>
-  <figure><img src="fotos/videollamada.jpg" alt="Videollamada viendo una serie juntos"><figcaption>Lejos, pero en la misma pantalla</figcaption></figure>
+  <figure><img src="fotos/videollamada.jpg" alt="Nuestro <em>aniversario</em>"></figure>
 </section>
 
 <section>
   <p class="mini">Diciembre</p>
   <h2>Nuestro primer <em>viaje juntos</em></h2>
-  <figure><img src="fotos/anonuevo.jpg" alt="Un beso frente a los globos de año nuevo"><figcaption>Así se empieza un año</figcaption></figure>
+  <figure><img src="fotos/anonuevo.jpg" alt="Nuestro primer <em>viaje juntos</em>"></figure>
 </section>
 
 <section>
   <p class="mini">Diciembre</p>
   <h2>Nuestros primeros <em>mercadillos</em></h2>
-  <figure><img src="fotos/mercadillo.jpg" alt="Tú sonriendo frente a la noria del mercado de Navidad"><figcaption>Brillabas más que la noria</figcaption></figure>
+  <figure><img src="fotos/mercadillo.jpg" alt="Nuestros primeros <em>mercadillos</em>"></figure>
 </section>
 
 <section>
   <p class="mini">Diciembre</p>
   <h2>Cada <em>comida</em></h2>
-  <figure><img src="fotos/comida.jpg" alt="Tú comiendo junto a una pizza"><figcaption>Mi vista favorita en la mesa</figcaption></figure>
+  <figure><img src="fotos/comida.jpg" alt="Cada <em>comida</em>"></figure>
 </section>
 
 <section>
-  <p class="mini">Nuestras cifras</p>
-  <h2>Contado <em>a ojo</em></h2>
+  <figure><img src="fotos/frankfurt.jpg" alt="Más linda que todos los rascacielos juntos"><figcaption>Más linda que todos los rascacielos juntos</figcaption></figure>
+</section>
+
+<section>
+  <figure><img src="fotos/calabaza.jpg" alt="Nuestra primera calabaza juntos"><figcaption>Nuestra primera calabaza juntos</figcaption></figure>
+</section>
+
+<section>
+  <figure><img src="fotos/candado.jpg" alt="Nuestro primer candadito juntos"><figcaption>Nuestro primer candadito juntos</figcaption></figure>
+</section>
+
+<section>
+  <figure><img src="fotos/escaleras.jpg" alt="Amo cada paseo"><figcaption>Amo cada paseo</figcaption></figure>
+</section>
+
+<section>
+  <figure><img src="fotos/parque.jpg" alt="Todos los días te veo como la mujer más hermosa del mundo"><figcaption>Todos los días te veo como la mujer más hermosa del mundo</figcaption></figure>
+</section>
+
+<section>
+  <figure><img src="fotos/castillo.jpg" alt="Me encanta tomarte fotos"><figcaption>Me encanta tomarte fotos</figcaption></figure>
+</section>
+
+<section>
+  <figure><img src="fotos/cocina.jpg" alt="Nosotros"></figure>
+</section>
+
+<section>
+  <figure><img src="fotos/muelle.jpg" alt="Nosotros"></figure>
+</section>
+
+<section>
+  <h2>Nuestras <em>cifras</em></h2>
   <ul>
     <li><b data-n="3600">3.600</b>besos (aprox.)</li>
     <li><b data-n="2">2</b>series terminadas JAJSJS</li>
@@ -106,8 +139,7 @@ blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
 </section>
 
 <section>
-  <p class="mini">Los premios del año</p>
-  <h2>Y la ganadora <em>es…</em></h2>
+  <h2><em>Premios</em></h2>
   <ul>
     <li>A quien se duerme en las pelis<strong>🏆 Tomate</strong></li>
     <li>A quien roba la manta<strong>🏆 Tomate</strong></li>
@@ -116,10 +148,12 @@ blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
 </section>
 
 <section>
-  <p class="mini">La prueba del delito</p>
-  <h2>Sin <em>comentarios</em></h2>
-  <figure><img src="fotos/dormida.jpg" alt="Tú dormida bajo una manta navideña"><figcaption>Dormida, con frío y con la manta</figcaption></figure>
-  <p>Y aun así somos <em>los que no paran de reír</em>.</p>
+  <figure><img src="fotos/dormida.jpg" alt="Nosotros"></figure>
+</section>
+
+<section>
+  <h2>Somos <em>así</em></h2>
+  <blockquote>Los que no paran de reír</blockquote>
 </section>
 
 <section>
@@ -132,20 +166,10 @@ blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
 </section>
 
 <section>
-  <p class="mini">Para el año que viene</p>
-  <h2>Te <em>prometo</em></h2>
-  <ul>
-    <li>Seguir cocinándote rico, como te gusta</li>
-    <li>Sorprenderte cada vez más</li>
-    <li>Mirarte con mucho amor cuando bailas</li>
-    <li>Reírme de tus ocurrencias</li>
-    <li>Disculparme cuando me equivoque</li>
-    <li>Amarte sin límites</li>
-  </ul>
+  <figure><img src="fotos/tunel.jpg" alt="Quiero que tengamos muchos más paseos juntos"><figcaption>Quiero que tengamos muchos más paseos juntos</figcaption></figure>
 </section>
 
 <section>
-  <p class="mini">La uva número doce</p>
   <figure><img src="fotos/juntos.jpg" alt="Nosotros dos sonriendo de noche"></figure>
   <div class="carta">
     <p>Te elijo cada día, mi amor. Deseo ser tu compañero este año nuevo que viene. Estoy muy agradecido y feliz de haber pasado estos 12 meses contigo. Me muero de ganas por abrazarte y ver tu sonrisa preciosa. Me muero de ganas por viajar juntos, conocer nuevos países, culturas y reírnos a carcajadas muchos más días.</p>
@@ -157,18 +181,17 @@ blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
 
 <nav>
   <button id="atras" aria-label="Anterior">←</button>
-  <button id="sigue" data-ir aria-label="Siguiente">Siguiente uva →</button>
+  <button id="sigue" data-ir aria-label="Siguiente">Siguiente →</button>
 </nav>
 </main>
 <script>
-const app=document.getElementById('app'),s=[...app.querySelectorAll('section')],u=document.getElementById('uvas'),
+const app=document.getElementById('app'),s=[...app.querySelectorAll('section')],u=document.querySelector('#barra i'),
 atras=document.getElementById('atras'),sigue=document.getElementById('sigue');
-s.forEach(()=>u.appendChild(document.createElement('i')));
 let i=0;
 function ver(n){
   i=Math.max(0,Math.min(s.length-1,n));
   s.forEach((e,k)=>{e.classList.toggle('on',k===i);if(k===i)e.scrollTop=0});
-  [...u.children].forEach((e,k)=>e.classList.toggle('on',k<=i));
+  u.style.width=(i+1)/s.length*100+'%';
   atras.style.visibility=i?'visible':'hidden';
   sigue.style.visibility=i&&i<s.length-1?'visible':'hidden';
 }
@@ -181,7 +204,7 @@ app.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x,dy=e.
   if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)ver(i+(dx<0?1:-1))},{passive:true});
 document.getElementById('brindis').onclick=()=>{
   for(let k=0;k<90;k++){const c=document.createElement('span');c.className='chispa';
-    c.style.cssText=`left:${Math.random()*100}%;top:-12px;background:${['#f2c65a','#fbf3df','#8d5bb5','#ff6b7d'][k%4]};--dx:${Math.random()*120-60}px;animation-delay:${Math.random()}s`;
+    c.style.cssText=`left:${Math.random()*100}%;top:-12px;background:${['#ff8fd8','#fff4ea','#9b6bff','#ff6b7d'][k%4]};--dx:${Math.random()*120-60}px;animation-delay:${Math.random()}s`;
     app.appendChild(c);setTimeout(()=>c.remove(),4000)}
 };
 ver(0);
