@@ -19,8 +19,8 @@ body{display:grid;place-items:center;overflow:hidden}
 #barra{position:absolute;z-index:3;top:calc(14px + env(safe-area-inset-top));left:18px;right:18px;height:6px;border-radius:9px;background:#fff4ea30}
 #barra i{display:block;height:100%;border-radius:9px;background:var(--rojo);transition:width .3s}
 .sobre{width:230px;flex-shrink:0;transform:rotate(-3deg)}
-section{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:16px;text-align:center;
-  padding:52px 26px calc(92px + env(safe-area-inset-bottom));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:.45s}
+section{position:absolute;left:0;right:0;top:calc(32px + env(safe-area-inset-top));bottom:calc(84px + env(safe-area-inset-bottom));display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:16px;text-align:center;
+  padding:16px 26px;overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:.45s}
 section.on{opacity:1;visibility:visible;transform:none}
 h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.1;font-weight:700}
 h1{font:700 1.8rem/1.25 Manrope,system-ui,sans-serif;max-width:12em}h2{font-size:2rem}
@@ -70,13 +70,13 @@ blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
 <section>
   <p class="mini">Junio</p>
   <h2>Nuestro <em>aniversario</em></h2>
-  <figure><img src="fotos/videollamada.jpg" alt="Nuestro <em>aniversario</em>"></figure>
+  <figure><img src="fotos/videollamada.jpg" alt="Nuestro aniversario"></figure>
 </section>
 
 <section>
   <p class="mini">Julio</p>
   <h2>Aquel <em>atardecer</em></h2>
-  <figure class="ancha"><img src="fotos/atardecer.jpg" alt="Aquel <em>atardecer</em>"></figure>
+  <figure class="ancha"><img src="fotos/atardecer.jpg" alt="Aquel atardecer"></figure>
 </section>
 
 <section>
@@ -135,19 +135,19 @@ blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
 <section>
   <p class="mini">Diciembre</p>
   <h2>Nuestro primer <em>viaje juntos</em></h2>
-  <figure><img src="fotos/anonuevo.jpg" alt="Nuestro primer <em>viaje juntos</em>"></figure>
+  <figure><img src="fotos/anonuevo.jpg" alt="Nuestro primer viaje juntos"></figure>
 </section>
 
 <section>
   <p class="mini">Diciembre</p>
   <h2>Nuestros primeros <em>mercadillos</em></h2>
-  <figure><img src="fotos/mercadillo.jpg" alt="Nuestros primeros <em>mercadillos</em>"></figure>
+  <figure><img src="fotos/mercadillo.jpg" alt="Nuestros primeros mercadillos"></figure>
 </section>
 
 <section>
   <p class="mini">Diciembre</p>
   <h2>Cada <em>comida</em></h2>
-  <figure><img src="fotos/comida.jpg" alt="Cada <em>comida</em>"></figure>
+  <figure><img src="fotos/comida.jpg" alt="Cada comida"></figure>
 </section>
 
 <section>
