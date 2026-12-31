@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noimageindex">
+<meta name="theme-color" content="#0f1330">
+<title>Doce uvas para Tomate</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍇</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,700;1,9..144,400&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--noche:#0f1330;--oro:#f2c65a;--crema:#fbf3df;--uva:#8d5bb5}
+html,body{height:100%;background:#07091a;color:var(--crema);font:500 16px/1.55 Manrope,system-ui,sans-serif}
+body{display:grid;place-items:center;overflow:hidden}
+#app{position:relative;width:min(100vw,460px);height:100vh;height:100dvh;overflow:hidden;
+  background:radial-gradient(120% 80% at 50% 0%,#232a63,var(--noche) 65%)}
+#uvas{position:absolute;z-index:3;top:calc(12px + env(safe-area-inset-top));left:14px;right:14px;display:flex;justify-content:space-between}
+#uvas i{width:18px;height:18px;border-radius:50%;border:1.5px solid #fbf3df55;transition:.3s}
+#uvas i.on{background:radial-gradient(circle at 35% 30%,#d9b3f2,var(--uva) 70%);border-color:transparent}
+section{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:safe center;gap:16px;text-align:center;
+  padding:52px 26px calc(92px + env(safe-area-inset-bottom));overflow-y:auto;opacity:0;visibility:hidden;transform:translateY(24px);transition:.45s}
+section.on{opacity:1;visibility:visible;transform:none}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.1;font-weight:700}
+h1{font-size:2.7rem}h2{font-size:2rem}
+em{color:var(--oro);font-weight:400}
+.mini{letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;color:var(--oro);font-weight:700}
+figure{background:var(--crema);padding:10px 10px 14px;border-radius:6px;box-shadow:0 18px 40px #0008;transform:rotate(-2deg);flex-shrink:0;max-width:100%}
+figure img{display:block;width:100%;max-width:320px;height:min(46vh,400px);object-fit:cover;border-radius:3px}
+figure.ancha img{height:min(34vh,260px)}
+figcaption{color:var(--noche);font:italic 1.05rem Fraunces,Georgia,serif;padding-top:8px}
+section:nth-of-type(even) figure{transform:rotate(2deg)}
+ul{list-style:none;width:100%;display:grid;gap:12px}
+li{background:#ffffff12;border:1px solid #f2c65a40;border-radius:18px;padding:14px 16px}
+li b{display:block;font:700 2.3rem/1.1 Fraunces,Georgia,serif;color:var(--oro)}
+li strong{display:block;font:700 1.3rem Fraunces,Georgia,serif;color:var(--oro)}
+button,a.boton{font:700 1rem Manrope,system-ui,sans-serif;border:0;border-radius:99px;padding:14px 26px;background:var(--oro);color:var(--noche);cursor:pointer;text-decoration:none;display:inline-block}
+nav{position:absolute;z-index:3;left:18px;right:18px;bottom:calc(20px + env(safe-area-inset-bottom));display:flex;justify-content:space-between}
+nav button{min-width:56px}
+#atras{background:#ffffff1c;color:var(--crema)}
+.disco{width:190px;height:190px;flex-shrink:0;border-radius:50%;background:repeating-radial-gradient(#111 0 3px,#222 4px 5px);display:grid;place-items:center;animation:gira 6s linear infinite;box-shadow:0 18px 40px #0008}
+.disco span{width:70px;height:70px;border-radius:50%;background:var(--oro);display:grid;place-items:center;font-size:1.8rem}
+@keyframes gira{to{transform:rotate(360deg)}}
+blockquote{font:italic 1.3rem/1.45 Fraunces,Georgia,serif;max-width:19em}
+.carta{background:var(--crema);color:var(--noche);border-radius:10px;padding:24px 22px;text-align:left;font:400 1.08rem/1.65 Fraunces,Georgia,serif}
+.carta p+p{margin-top:14px}
+.carta .firma{text-align:right;font-style:italic}
+.racimo{font-size:4.5rem;animation:flota 2.6s ease-in-out infinite}
+@keyframes flota{50%{transform:translateY(-10px)}}
+.chispa{position:absolute;z-index:4;pointer-events:none;width:9px;height:9px;border-radius:50%;animation:cae 2.6s ease-in forwards}
+@keyframes cae{to{transform:translate(var(--dx),105vh) rotate(500deg);opacity:.2}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main id="app">
+<div id="uvas" aria-hidden="true"></div>
+
+<section>
+  <div class="racimo">🍇</div>
+  <p class="mini">De Jotica para Tomate</p>
+  <h1>Doce uvas<br><em>para ti</em></h1>
+  <p>Antes de que acabe el año, cómete estas doce conmigo. Una por cada mes que pasé a tu lado.</p>
+  <button data-ir>Abrir mi regalo</button>
+</section>
+
+<section>
+  <p class="mini">Julio</p>
+  <h2>Aquel <em>atardecer</em></h2>
+  <figure class="ancha"><img src="fotos/atardecer.jpg" alt="Tú mirando el atardecer en la playa"><figcaption>El sol bajando y yo mirándote a ti</figcaption></figure>
+</section>
+
+<section>
+  <p class="mini">Junio</p>
+  <h2>Nuestro <em>aniversario</em></h2>
+  <figure><img src="fotos/videollamada.jpg" alt="Videollamada viendo una serie juntos"><figcaption>Lejos, pero en la misma pantalla</figcaption></figure>
+</section>
+
+<section>
+  <p class="mini">Diciembre</p>
+  <h2>Nuestro primer <em>viaje juntos</em></h2>
+  <figure><img src="fotos/anonuevo.jpg" alt="Un beso frente a los globos de año nuevo"><figcaption>Así se empieza un año</figcaption></figure>
+</section>
+
+<section>
+  <p class="mini">Diciembre</p>
+  <h2>Nuestros primeros <em>mercadillos</em></h2>
+  <figure><img src="fotos/mercadillo.jpg" alt="Tú sonriendo frente a la noria del mercado de Navidad"><figcaption>Brillabas más que la noria</figcaption></figure>
+</section>
+
+<section>
+  <p class="mini">Diciembre</p>
+  <h2>Cada <em>comida</em></h2>
+  <figure><img src="fotos/comida.jpg" alt="Tú comiendo junto a una pizza"><figcaption>Mi vista favorita en la mesa</figcaption></figure>
+</section>
+
+<section>
+  <p class="mini">Nuestras cifras</p>
+  <h2>Contado <em>a ojo</em></h2>
+  <ul>
+    <li><b data-n="3600">3.600</b>besos (aprox.)</li>
+    <li><b data-n="2">2</b>series terminadas JAJSJS</li>
+    <li><b data-n="340">340</b>kilómetros para vernos</li>
+  </ul>
+</section>
+
+<section>
+  <p class="mini">Los premios del año</p>
+  <h2>Y la ganadora <em>es…</em></h2>
+  <ul>
+    <li>A quien se duerme en las pelis<strong>🏆 Tomate</strong></li>
+    <li>A quien roba la manta<strong>🏆 Tomate</strong></li>
+    <li>A quien siempre tiene frío<strong>🏆 Tomate</strong></li>
+  </ul>
+</section>
+
+<section>
+  <p class="mini">La prueba del delito</p>
+  <h2>Sin <em>comentarios</em></h2>
+  <figure><img src="fotos/dormida.jpg" alt="Tú dormida bajo una manta navideña"><figcaption>Dormida, con frío y con la manta</figcaption></figure>
+  <p>Y aun así somos <em>los que no paran de reír</em>.</p>
+</section>
+
+<section>
+  <p class="mini">Nuestra canción</p>
+  <div class="disco" aria-hidden="true"><span>♥</span></div>
+  <h2>Autodiagnóstico</h2>
+  <p>Camilo</p>
+  <blockquote>“Me volví a enfermar de algo que pensaba ya haber sanado &lt;3”</blockquote>
+  <a class="boton" href="https://open.spotify.com/search/Autodiagn%C3%B3stico%20Camilo" target="_blank" rel="noopener">▶ Escúchala</a>
+</section>
+
+<section>
+  <p class="mini">Para el año que viene</p>
+  <h2>Te <em>prometo</em></h2>
+  <ul>
+    <li>Seguir cocinándote rico, como te gusta</li>
+    <li>Sorprenderte cada vez más</li>
+    <li>Mirarte con mucho amor cuando bailas</li>
+    <li>Reírme de tus ocurrencias</li>
+    <li>Disculparme cuando me equivoque</li>
+    <li>Amarte sin límites</li>
+  </ul>
+</section>
+
+<section>
+  <p class="mini">La uva número doce</p>
+  <figure><img src="fotos/juntos.jpg" alt="Nosotros dos sonriendo de noche"></figure>
+  <div class="carta">
+    <p>Te elijo cada día, mi amor. Deseo ser tu compañero este año nuevo que viene. Estoy muy agradecido y feliz de haber pasado estos 12 meses contigo. Me muero de ganas por abrazarte y ver tu sonrisa preciosa. Me muero de ganas por viajar juntos, conocer nuevos países, culturas y reírnos a carcajadas muchos más días.</p>
+    <p>Prometo seguir cocinándote rico como te gusta, sorprendiéndote cada vez más, mirarte con mucho amor cuando bailas, reírme de tus ocurrencias, callar cuando debo, corregir cuando sea apropiado, disculparme cuando me equivoque, y amarte sin límites.</p>
+    <p class="firma">Jotica</p>
+  </div>
+  <button id="brindis">🥂 ¡Feliz año, mi amor!</button>
+</section>
+
+<nav>
+  <button id="atras" aria-label="Anterior">←</button>
+  <button id="sigue" data-ir aria-label="Siguiente">Siguiente uva →</button>
+</nav>
+</main>
+<script>
+const app=document.getElementById('app'),s=[...app.querySelectorAll('section')],u=document.getElementById('uvas'),
+atras=document.getElementById('atras'),sigue=document.getElementById('sigue');
+s.forEach(()=>u.appendChild(document.createElement('i')));
+let i=0;
+function ver(n){
+  i=Math.max(0,Math.min(s.length-1,n));
+  s.forEach((e,k)=>{e.classList.toggle('on',k===i);if(k===i)e.scrollTop=0});
+  [...u.children].forEach((e,k)=>e.classList.toggle('on',k<=i));
+  atras.style.visibility=i?'visible':'hidden';
+  sigue.style.visibility=i&&i<s.length-1?'visible':'hidden';
+}
+app.addEventListener('click',e=>{if(e.target.closest('[data-ir]'))ver(i+1)});
+atras.onclick=()=>ver(i-1);
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')ver(i+1);if(e.key==='ArrowLeft')ver(i-1)});
+let x,y;
+app.addEventListener('touchstart',e=>{x=e.touches[0].clientX;y=e.touches[0].clientY},{passive:true});
+app.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-x,dy=e.changedTouches[0].clientY-y;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)ver(i+(dx<0?1:-1))},{passive:true});
+document.getElementById('brindis').onclick=()=>{
+  for(let k=0;k<90;k++){const c=document.createElement('span');c.className='chispa';
+    c.style.cssText=`left:${Math.random()*100}%;top:-12px;background:${['#f2c65a','#fbf3df','#8d5bb5','#ff6b7d'][k%4]};--dx:${Math.random()*120-60}px;animation-delay:${Math.random()}s`;
+    app.appendChild(c);setTimeout(()=>c.remove(),4000)}
+};
+ver(0);
+</script>
+</body>
+</html>
